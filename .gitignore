@@ -17,7 +17,6 @@ venv/
 # Environment files
 .env
 *.env
-!frontend/.env
 
 # IDE
 .vscode/
